@@ -11,6 +11,12 @@ Welcome to the youtube-discussions-archive wiki!
 * ChibiFighter = UCeP6UbQ52lQhxC0G5gGWjPg
 * DeepercuttsALT = CNcmlsDTOwKL2KRFXTxMTFA
 
+## Discussions hidden
+* Deepercutt - UCnnwqY8kHZwmjBRTpjsdTBA
+* Deceased Crab - UC9nWWJFKULXtjTfEDEPjX6A
+* geriatric1927 - UC9pKXHIbEZXelvUgyNIStMw
+* lonelygirl15 - UCVEfyEuLJpgw_y4jSgV8Rtg
+
 ## Other channels:
 * UCJ_t5OauM464iMhcuc6Pjqw - single page with replies
 * UCYSKWCi5-UdlPVPcEvqTXOQ - one reply only visible in newest sorting mode
