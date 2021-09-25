@@ -18,8 +18,8 @@ Welcome to the youtube-discussions-archive wiki!
 * lonelygirl15 = UCVEfyEuLJpgw_y4jSgV8Rtg
 
 ## Other channels:
-* UCJ_t5OauM464iMhcuc6Pjqw - single page with replies
-* UCYSKWCi5-UdlPVPcEvqTXOQ - one reply only visible in newest sorting mode
+* UCJ_t5OauM464iMhcuc6Pjqw = single page with replies
+* UCYSKWCi5-UdlPVPcEvqTXOQ = one reply only visible in newest sorting mode
 * Seravy Sensei - UCyzaiOM82onoVSAsYh7oeVg visible discussion tab, multiple pages and replies
 * lowercaseletters = UCF3JluVGF--SAcLs5l__mjg
 * smosh (replaced with community tab) = UCY30JRSgfhYXA6i6xX1erWg
