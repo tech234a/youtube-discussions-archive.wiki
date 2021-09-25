@@ -9,7 +9,7 @@ Welcome to the youtube-discussions-archive wiki!
 * spaceperfected3 = UCUXdzjuWn5w-dzgj8U4p3VQ
 * TheDungeonMaster38 = UCtAH8dkBR6Xj1nqumS-KHlA
 * ChibiFighter = UCeP6UbQ52lQhxC0G5gGWjPg
-* DeepercuttsALT = CNcmlsDTOwKL2KRFXTxMTFA
+* DeepercuttsALT = UCNcmlsDTOwKL2KRFXTxMTFA
 
 ## Discussions hidden
 * Deepercutt = UCnnwqY8kHZwmjBRTpjsdTBA
