@@ -12,10 +12,10 @@ Welcome to the youtube-discussions-archive wiki!
 * DeepercuttsALT = CNcmlsDTOwKL2KRFXTxMTFA
 
 ## Discussions hidden
-* Deepercutt - UCnnwqY8kHZwmjBRTpjsdTBA
-* Deceased Crab - UC9nWWJFKULXtjTfEDEPjX6A
-* geriatric1927 - UC9pKXHIbEZXelvUgyNIStMw
-* lonelygirl15 - UCVEfyEuLJpgw_y4jSgV8Rtg
+* Deepercutt = UCnnwqY8kHZwmjBRTpjsdTBA
+* Deceased Crab = UC9nWWJFKULXtjTfEDEPjX6A
+* geriatric1927 = UC9pKXHIbEZXelvUgyNIStMw
+* lonelygirl15 = UCVEfyEuLJpgw_y4jSgV8Rtg
 
 ## Other channels:
 * UCJ_t5OauM464iMhcuc6Pjqw - single page with replies
